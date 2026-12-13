@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-ai-system"
+version = "0.1.0"
+description = "Auditable support-ticket agent with allowlisted tools and human approval"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+agentic-system = "agentic_system.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
