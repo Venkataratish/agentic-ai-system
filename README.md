@@ -1,5 +1,18 @@
 # Agentic AI System
 
+![Project card](card.png)
+
+[![CI](https://github.com/Venkataratish/agentic-ai-system/actions/workflows/tests.yml/badge.svg)](https://github.com/Venkataratish/agentic-ai-system/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/language-Python-blue.svg)
+
+## Evaluation / Proof
+
+| Item | Result |
+| --- | --- |
+| Tests | 5 passing |
+| Human approval | Required before send |
+| Tools | Allowlisted tools + execution trace |
+| Planning | Deterministic — no LLM yet |
+
 A small, auditable agent workflow for employee support tickets. The agent
 classifies a ticket, searches a local knowledge base, drafts a response, and
 stops for human approval before anything is sent.
